@@ -49,7 +49,7 @@ The dataset consists of multiple files detailing products, transactions, and cus
 | `transaction_line_items.csv` | Granular line-item breakdown per transaction |
 | `vendor_network.csv` | Vendor and supplier relationship data |
 
-![Schema](assets/Schema.png)
+![Schema](assets/Schema-diagram.png)
 
 ---
 
